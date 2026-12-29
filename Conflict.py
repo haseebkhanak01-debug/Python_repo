@@ -1,1 +1,0 @@
-print("Line 1 : Main code")
